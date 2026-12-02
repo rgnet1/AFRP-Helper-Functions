@@ -25,7 +25,7 @@ class MagazineConfig:
         self.dropbox_folder_path = '/hathihe ramallah'
         
         # Server settings
-        self.server_ip = "192.168.2.11"
+        self.server_ip = "192.168.8.11"
         self.server_user = "root"
         self.server_password = self._get_env("SERVER_PASSWORD", required=False)
         self.server_path = "/mnt/user/Ramzey/AFRP Archive/Magazine-Issues-2022-Present/"
